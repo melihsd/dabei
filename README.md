@@ -4,8 +4,22 @@
 
 A small self-hosted planner for teams. Everyone marks when they're in – full days or time slots – and can leave a short note or an emoji on their entry. One container, one SQLite file, no external services.
 
+```sh
+docker run -d -p 3000:3000 -v dabei-data:/app/data -e ADMIN_PASSWORD=change-me ghcr.io/melihsd/dabei
+```
+
+**[Quick start](#quick-start)** · **[Configuration](#configuration)** · **[Deployment](#deployment)** · [Docker image](https://github.com/melihsd/dabei/pkgs/container/dabei)
+
 [![Docker](https://github.com/melihsd/dabei/actions/workflows/docker.yml/badge.svg)](https://github.com/melihsd/dabei/actions/workflows/docker.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](LICENSE)
+![SvelteKit](https://img.shields.io/badge/SvelteKit-Svelte%205-black?logo=svelte)
+![Bun](https://img.shields.io/badge/runtime-Bun-black?logo=bun)
+![SQLite](https://img.shields.io/badge/storage-SQLite-black?logo=sqlite)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-dark.png">
+  <img src="docs/screenshot-light.png" alt="dabei week view: one card per workday with colored name chips, today highlighted, notes and emojis on the chips">
+</picture>
 
 > Inspired by [office-zeit](https://github.com/nestoririondo/office-zeit) by Nestor Iriondo. Written from scratch.
 
